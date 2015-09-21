@@ -1,0 +1,38 @@
+# フォルダ構造
+
+- [root]
+    - [php]
+    - [html]
+        - [font]
+            - 各種必要なフォント
+        - [image]
+            - 各種必要なフォント
+        - [jade]
+            - index.jade
+            - single.jade
+            - page.jade
+            - tags.jade
+            - categories.jade
+            - search.jade
+            - _header.jade
+            - _footer.jade
+        - [scss]
+            - style.scss
+            - _normalize.scss
+            - _mod.scss
+            - _var.scss
+            - _mixin.scss
+            - _layout.scss
+            - _base.scss
+        - index.jade
+            - single.html
+            - page.html
+            - tags.html
+            - categories.html
+            - search.html
+    - .gitignore
+    - gulp.js
+    - package.json
+    - README.md
+    - LICENSE.md
+    - config.rb
